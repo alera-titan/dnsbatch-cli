@@ -1,0 +1,11 @@
+{
+  "name": "dnsbatch-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "author": "Diego Castillo",
+  "scripts": {
+    "start": "node --experimental-strip-types src/dnsbatch.ts",
+    "test": "node --test --experimental-strip-types tests/"
+  }
+}
